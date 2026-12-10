@@ -1,6 +1,19 @@
 name := "misc-explorations-scala"
-
 version := "0.2"
+scalaVersion := "3.9.0"
+
+scalacOptions ++= Seq(
+  "-deprecation",
+  "-feature",
+  "-unchecked",
+  "-language:strictEquality",
+  "-Wunused:all",
+  "-Wvalue-discard",
+  "-Wnonunit-statement",
+  "-Yexplicit-nulls",
+  "-Wsafe-init",
+  "-Werror"
+)
 
 libraryDependencies ++= Seq(
   "org.scalaz"     %% "scalaz-core" % "7.4.0-M17",
