@@ -11,9 +11,8 @@ scalacOptions ++= Seq(
   "-Wvalue-discard",
   "-Wnonunit-statement",
   "-Yexplicit-nulls",
-  "-Wsafe-init",
-  "-Werror"
-)
+  "-Wsafe-init"
+) ++ Option.when(sys.env.contains("CI"))("-Werror")
 
 libraryDependencies ++= Seq(
   "org.scalaz"     %% "scalaz-core" % "7.4.0-M17",
